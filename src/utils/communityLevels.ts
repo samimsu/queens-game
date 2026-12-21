@@ -777,6 +777,9 @@ import level775 from "./community-levels/level775";
 import level776 from "./community-levels/level776";
 import level777 from "./community-levels/level777";
 import level778 from "./community-levels/level778";
+import level779 from "./community-levels/level779";
+import level780 from "./community-levels/level780";
+import level781 from "./community-levels/level781";
 
 export const communityLevels: { [key: string]: CommunityLevel } = {
   level1,
@@ -1557,4 +1560,7 @@ export const communityLevels: { [key: string]: CommunityLevel } = {
   level776,
   level777,
   level778,
+  level779,
+  level780,
+  level781,
 };
